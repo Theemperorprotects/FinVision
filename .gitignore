@@ -1,0 +1,20 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.class
+*.so
+# 虚拟环境
+env/
+venv/
+# 模型文件 (不上传)
+*.bin
+*.safetensors
+*.pth
+# 向量索引
+*.index
+*.faiss
+# 日志临时文件
+*.log
+tmp/
+# Gradio 缓存
+gradio_cached_examples/
